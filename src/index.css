@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-gta-purple: #a855f7;
+  --color-gta-pink: #ec4899;
+  --color-gta-neon-pink: #ff007f;
+  --color-gta-neon-purple: #b5179e;
+  --color-gta-dark-bg: #06020c;
+  --color-gta-dark-card: #130a24;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Space Grotesk", sans-serif;
+}
+
+@utility neon-glow-pink {
+  box-shadow: 0 0 15px rgba(255, 0, 127, 0.4), 0 0 30px rgba(255, 0, 127, 0.2);
+}
+
+@utility neon-glow-purple {
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.4), 0 0 30px rgba(168, 85, 247, 0.2);
+}
+
+@utility text-shadow-pink {
+  text-shadow: 0 0 8px rgba(255, 0, 127, 0.6);
+}
+
+@utility text-shadow-purple {
+  text-shadow: 0 0 8px rgba(168, 85, 247, 0.6);
+}

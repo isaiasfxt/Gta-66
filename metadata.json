@@ -1,0 +1,6 @@
+{
+  "name": "Landing Page de Vendas GTA 6",
+  "description": "Landing page de vendas de alta conversão para o e-book do método GTA 6.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
